@@ -49,7 +49,7 @@ require_once '../includes/header.php';
     <?php $summary = [
         ['Total Revenue','₹'.number_format($total_revenue,2),'fa-indian-rupee-sign','success'],
         ['Pending Collections','₹'.number_format($pending_amount,2),'fa-clock','warning'],
-        ['Total Bills','$total_bills','fa-file-invoice','primary'],
+        ['Total Bills',$total_bills,'fa-file-invoice','primary'],
         ['Bills Paid',$paid_bills.' / '.$total_bills,'fa-check-circle','info'],
     ];
     foreach ($summary as $s): ?>
